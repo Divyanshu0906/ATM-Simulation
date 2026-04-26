@@ -1,5 +1,5 @@
-#ATM Simulation
+#ATM Simulation#
 *This is a ATM Simulation*
-#Where:
-*Functions included:*
+*Where:*
+#Functions included:#
 *.Display Balnance*
