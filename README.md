@@ -3,3 +3,6 @@
 *Where:*
 #Functions included:#
 *.Display Balnance*
+*Withdraw Money*
+*Deposit Money *
+*Statement(transaction record)*
